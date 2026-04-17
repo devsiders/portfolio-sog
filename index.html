@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio of Santiago Osorio, Software Developer & Technical Support Specialist. Discover my full-stack applications, technical projects, and IT solutions." />
+    <title>Santiago Osorio - Portfolio</title>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Outfit:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <!-- ─── NAVBAR ────── -->
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+            <div class="container">
+
+                <a class="navbar-brand" href="#hero">
+                    &lt;<span>S</span>og /&gt;
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                    aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+                    <ul class="navbar-nav gap-1">
+                        <li class="nav-item"><a class="nav-link" href="#about">Sobre mí</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#experience">Experiencia</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Proyectos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ─── HERO ──── -->
+        <section id="hero">
+            <div class="container">
+                <div class="row align-items-center pt-5 mt-3">
+                    <div class="col-lg-8 col-xl-7">
+
+                        <div class="hero-tag mb-3 reveal">
+                            <span class="hero-tag-dot"></span>
+                            Disponible para trabajar
+                        </div>
+
+                        <h1 class="hero-name reveal">
+                            Santiago <span class="gradient-text">Osorio</span>
+                        </h1>
+
+                        <p class="hero-role reveal">
+
+                            Desarrollador Software <span>&</span> Soporte TI
+                        </p>
+
+                        <p class="hero-desc reveal">
+                            Construyo aplicaciones web fullstack, automatizo flujos con Python
+                            y resuelvo problemas técnicos complejos con enfoque claro y soluciones reales.
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-3 mt-4 reveal">
+                            <a href="/assets/cv/CV_Santiago_Osorio.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary-custom">
+                                <i class="bi bi-file-earmark-person"></i> Descargar CV
+                            </a>
+                            <a href="#projects" class="btn-outline-custom">
+                                <i class="bi bi-grid-1x2"></i> Ver proyectos
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- ─── Code mode ───────── -->
+                    <div class="col-lg-4 d-none d-lg-flex justify-content-end reveal">
+                        <div class="hero-code-card">
+                            <div class="code-header">
+                                <span class="code-dot red"></span>
+                                <span class="code-dot yellow"></span>
+                                <span class="code-dot green"></span>
+                                <span class="code-filename mono">dev.config.js</span>
+                            </div>
+                            <pre class="code-body"><code><span class="c-blue">const</span> <span class="c-white">dev</span> <span class="c-muted">=</span> {
+    <span class="c-purple">name</span><span class="c-muted">:</span> <span class="c-red">"Santiago"</span>,
+    <span class="c-purple">stack</span><span class="c-muted">:</span> [
+        <span class="c-red">"React"</span>, <span class="c-red">"Node.js"</span>,
+        <span class="c-red">"Python"</span>, <span class="c-red">"Express"</span>
+    ],
+    <span class="c-purple">support</span><span class="c-muted">:</span> <span class="c-blue">true</span>,
+    <span class="c-purple">available</span><span class="c-muted">:</span> <span class="c-blue">true</span>,
+    };</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ─── ABOUT ───────── -->
+        <section id="about">
+            <div class="container">
+                <div class="row align-items-center g-5">
+
+                    <!-- Avatar / visual -->
+                    <div class="col-lg-4 text-center reveal">
+                        <div class="about-avatar-wrap">
+                            <div class="about-avatar">
+                                <i class="bi bi-person-fill"></i>
+                            </div>
+                            <div class="avatar-ring"></div>
+                        </div>
+                    </div>
+
+                    <!-- Bio -->
+                    <div class="col-lg-8 reveal">
+                        <span class="section-label">Sobre mí</span>
+                        <h2 class="section-title">
+                            1 año contruyendo<br />
+                            <span class="gradient-text">código limpio</span>
+                        </h2>
+                        <p class="text-muted-custom mb-4">
+                            Soy un desarrollador fullstack con experiencia en React, Node.js, Python y bases de datos
+                            relacionales. Me especializo en construir aplicaciones web funcionales y herramientas
+                            de automatización que resuelven problemas reales.
+                        </p>
+                        <p class="text-muted-custom mb-4">
+                            Combino mi perfil técnico con habilidades en soporte IT, lo que me permite comunicar
+                            soluciones de forma clara tanto a equipos de desarrollo como a usuarios finales.
+                        </p>
+
+                        <!-- Skills chips -->
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="skill-chip">React</span>
+                            <span class="skill-chip">TypeScript</span>
+                            <span class="skill-chip">JavaScript</span>
+                            <span class="skill-chip">Angular</span>
+                            <span class="skill-chip">Bootstrap</span>
+                            <span class="skill-chip">Python</span>
+                            <span class="skill-chip">Node.js</span>
+                            <span class="skill-chip">Django</span>
+                            <span class="skill-chip">PostgreSQL</span>
+                            <span class="skill-chip">MySQL</span>
+                            <span class="skill-chip">AWS</span>
+                            <span class="skill-chip">Git</span>
+                            <span class="skill-chip">REST APIs</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ─── EXPERIENCE ─────────────────────────────────────────────────── -->
+        <section id="experience">
+            <div class="container">
+
+                <div class="text-center mb-5 reveal">
+                    <span class="section-label">Experiencia</span>
+                    <h2 class="section-title">Mi trayectoria profesional</h2>
+                </div>
+
+                <div class="timeline reveal">
+
+                    <!-- Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot blue"></div>
+                        <div class="timeline-card">
+                            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-1">
+                                <h3 class="timeline-role">Desarrollador Software</h3>
+                                <span class="timeline-date">Dic 2024 — Ene 2026</span>
+                            </div>
+                            <p class="timeline-company"><i class="bi bi-laptop"></i> CharlieApps · Remoto</p>
+                            <p class="timeline-desc">
+                                Desarrolle interfaces dinámicas utilizando ReactJS, logrando una reducción en
+                                los tiempos de carga mediante la implementación de componentes
+                                reutilizables. Integré servicios externos a través del consumo de APIs REST,
+                                garantizando la sincronización de datos en tiempo real y la eficiencia de los
+                                flujos de trabajo. Desplegué diseñosresponsivos que mejoraron la retención de
+                                usuarios en dispositivos móviles en un 70%.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot purple"></div>
+                        <div class="timeline-card">
+                            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-1">
+                                <h3 class="timeline-role">Soporte Técnico Call center</h3>
+                                <span class="timeline-date">Oct 2024 — Dic 2024</span>
+                            </div>
+                            <p class="timeline-company"><i class="bi bi-headset"></i> Max Vision Corp · Cali, Colombia</p>
+                            <p class="timeline-desc">
+                                Optimicé la logística operativa a nivel nacional mediante la resolución proactiva
+                                de fallos técnicos en instalaciones de campo. Garanticé la continuidad del
+                                servicio en el sector telecomunicaciones, gestionando la reprogramación
+                                eficiente de rutas y soporte especializado bajo KPIs de alta calidad.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot gray"></div>
+                        <div class="timeline-card">
+                            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-1">
+                                <h3 class="timeline-role">Aprendiz Desarrollador de Software</h3>
+                                <span class="timeline-date">Jul 2023 — Ene 2024</span>
+                            </div>
+                            <p class="timeline-company"><i class="bi bi-building"></i> SIESA · Cali, Colombia</p>
+                            <p class="timeline-desc">
+                                Lideré la migración crítica de bases de datos de MySQL a PostgreSQL alojadas en
+                                AWS, lo que resultó en una mejora del 30% en la velocidad de respuesta del
+                                sistema CRM. Sincronicé las necesidades operativas con soluciones de backend,
+                                asegurando la integridad de los datos y la escalabilidad del producto principal
+                                de la empresa. Colaboré en el ciclo de vida completo del desarrollo (SDLC),
+                                desde el levantamiento de requerimientos hasta el testing y despliegue.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ─── PROJECTS ──────────────────────────────────────────────── -->
+        <section id="projects">
+            <div class="container">
+
+                <div class="text-center mb-5 reveal">
+                    <span class="section-label">Proyectos</span>
+                    <h2 class="section-title">Cosas que he construido</h2>
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- Project 1 -->
+                    <div class="col-md-6 col-xl-4 reveal">
+                        <div class="project-card h-100">
+                            <div class="project-img-wrap">
+                                <div class="project-img-placeholder">
+                                    <i class="bi bi-soundwave"></i>
+                                </div>
+                                <span class="project-badge">Python · AI</span>
+                            </div>
+                            <div class="project-body">
+                                <h3 class="project-title">WhisperApp</h3>
+                                <p class="project-desc">
+                                    Herramienta fullstack de transcripción y traducción de audio
+                                    usando Whisper local. Soporte YouTube, progreso en tiempo real y
+                                    formato con Claude API.
+                                </p>
+                                <div class="project-tech">
+                                    <span>React</span><span>Node.js</span><span>Python</span><span>Whisper</span>
+                                </div>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com/SOGD12/whisper-app" target="_blank" class="project-link">
+                                    <i class="bi bi-github"></i> Código
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="col-md-6 col-xl-4 reveal">
+                        <div class="project-card h-100">
+                            <div class="project-img-wrap">
+                                <div class="project-img-placeholder purple">
+                                    <i class="bi bi-aspect-ratio"></i>
+                                </div>
+                                <span class="project-badge">Canvas Logic</span>
+                            </div>
+                            <div class="project-body">
+                                <h3 class="project-title">Fabric.js Sog test</h3>
+                                <p class="project-desc">
+                                    Editor de canvas interactivo con drag & drop.
+                                </p>
+                                <div class="project-tech">
+                                    <span>React</span><span>JavaScript</span><span>Fabric.js</span>
+                                </div>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com/SOGD12/Fabric.js-Sog-test" target="_blank" class="project-link">
+                                    <i class="bi bi-github"></i> Código
+                                </a>
+                                <a href="https://fabric-js-sog-test.vercel.app/" target="_blank" class="project-link primary">
+                                    Demo <i class="bi bi-arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="col-md-6 col-xl-4 reveal">
+                        <div class="project-card h-100">
+                            <div class="project-img-wrap">
+                                <div class="project-img-placeholder red">
+                                    <i class="bi bi-mortarboard"></i>
+                                </div>
+                                <span class="project-badge">EdTech Platform</span>
+                            </div>
+                            <div class="project-body">
+                                <h3 class="project-title">Cursos de Programación</h3>
+                                <p class="project-desc">
+                                    Landing page de cursos de programación con secciones de planes, 
+                                    FAQ y testimonios.
+                                </p>
+                                <div class="project-tech">
+                                    <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                                </div>
+                            </div>
+                            <div class="project-footer">
+                                <a href="https://github.com/SOGD12/pg_cursos" target="_blank" class="project-link">
+                                    <i class="bi bi-github"></i> Código
+                                </a>
+                                <a href="https://pg-cursos.vercel.app/" target="_blank" class="project-link primary">
+                                    Demo <i class="bi bi-arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ─── CONTACT ─────────── -->
+        <section id="contact">
+            <div class="container">
+
+                <div class="contact-wrapper reveal">
+                    <!-- Glow background -->
+                    <div class="contact-glow"></div>
+
+                    <div class="row align-items-center g-5 position-relative">
+
+                        <div class="col-lg-6">
+                            <span class="section-label">Contacto</span>
+                            <h2 class="section-title mb-3">
+                                ¿Hablamos de tu <span class="gradient-text">próximo proyecto</span>?
+                            </h2>
+                            <p class="text-muted-custom mb-4">
+                                Estoy disponible para proyectos freelance, colaboraciones técnicas
+                                y posiciones remotas. Escríbeme y respondré en menos de 24 horas.
+                            </p>
+                            <a href="mailto:sogd12@hotmail.com" class="btn-primary-custom mb-4">
+                                <i class="bi bi-envelope-fill"></i> sogd12@hotmail.com
+                            </a>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="contact-links">
+                                <a href="https://github.com/SOGD12" target="_blank" class="contact-link-card">
+                                    <div class="contact-link-icon github">
+                                        <i class="bi bi-github"></i>
+                                    </div>
+                                    <div>
+                                        <div class="contact-link-title">GitHub</div>
+                                        <div class="contact-link-sub">@SOGD12</div>
+                                    </div>
+                                    <i class="bi bi-arrow-up-right ms-auto"></i>
+                                </a>
+
+                                <a href="https://www.linkedin.com/in/sogd" target="_blank" class="contact-link-card">
+                                    <div class="contact-link-icon linkedin">
+                                        <i class="bi bi-linkedin"></i>
+                                    </div>
+                                    <div>
+                                        <div class="contact-link-title">LinkedIn</div>
+                                        <div class="contact-link-sub">Santiago Osorio Garcia</div>
+                                    </div>
+                                    <i class="bi bi-arrow-up-right ms-auto"></i>
+                                </a>
+
+                                <a href="mailto:sogd12@hotmail.com" class="contact-link-card">
+                                    <div class="contact-link-icon email">
+                                        <i class="bi bi-envelope-fill"></i>
+                                    </div>
+                                    <div>
+                                        <div class="contact-link-title">Email</div>
+                                        <div class="contact-link-sub">sogd12@hotmail.com</div>
+                                    </div>
+                                    <i class="bi bi-arrow-up-right ms-auto"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ─── FOOTER ─────── -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+                <span class="footer-copy">
+                    © 2026 Santiago Osorio
+                </span>
+                <a href="#hero" class="back-to-top" aria-label="Ir al inicio de la página">
+                    <i class="bi bi-arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+    <!-- Custom JS -->
+    <script src="/js/main.js" defer></script>
+
+</body>
+
+</html>
